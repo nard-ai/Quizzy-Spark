@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #000000;
+  --color-orange: #ff5400;
+  --color-blush: #f9e2e1;
+  --color-cream: #f8eee8;
+  --color-leaf: #0f6b3a;
+  --font-display: 'Anton', 'Impact', sans-serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+}
+
+html { background: var(--color-orange); }
+body { font-family: var(--font-sans); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+.display { font-family: var(--font-display); font-weight: 400; line-height: 0.88; letter-spacing: -0.01em; text-transform: uppercase; }
+.wrap-anywhere { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--color-orange); outline-offset: 3px; }
+
+@keyframes jen-walk { 0% { transform: translateX(0) scaleX(1); } 48% { transform: translateX(var(--walk, 60vw)) scaleX(1); } 50% { transform: translateX(var(--walk, 60vw)) scaleX(-1); } 98% { transform: translateX(0) scaleX(-1); } 100% { transform: translateX(0) scaleX(1); } }
+@keyframes jen-step { 0%,100% { transform: rotate(14deg); } 50% { transform: rotate(-14deg); } }
+@keyframes jen-step-b { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+@keyframes jen-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes jen-jump { 0%,100% { transform: translateY(0); } 35% { transform: translateY(-18px) rotate(-3deg); } 60% { transform: translateY(0); } 75% { transform: translateY(-6px); } }
+@keyframes jen-wave { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-25deg); } 75% { transform: rotate(15deg); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes draw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+
+.jen-walker { animation: jen-walk 22s linear infinite; }
+.jen-leg-a { transform-origin: 50% 0; transform-box: fill-box; animation: jen-step 0.5s ease-in-out infinite; }
+.jen-leg-b { transform-origin: 50% 0; transform-box: fill-box; animation: jen-step-b 0.5s ease-in-out infinite; }
+.jen-bob { animation: jen-bob 0.5s ease-in-out infinite; }
+.jen-idle { animation: jen-bob 2.4s ease-in-out infinite; }
+.jen-jump { animation: jen-jump 0.9s ease-out 2; }
+.jen-wave-arm { transform-origin: 0% 100%; transform-box: fill-box; animation: jen-wave 0.45s ease-in-out 3; }
+.fade-up { animation: fade-up 0.35s ease-out both; }
+.draw { stroke-dasharray: 400; animation: draw 1.2s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jen-walker, .jen-leg-a, .jen-leg-b, .jen-bob, .jen-idle, .jen-jump, .jen-wave-arm, .fade-up, .draw { animation: none !important; }
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Engage users with interactive quizzes on functional strategies, enhancing understanding and retention of key concepts for students and professionals alike.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

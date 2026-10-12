@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "fs-001",
+    "section": "Foundations & Levels",
+    "prompt": "According to the lesson, a functional strategy is the ___ for a key functional area within a company.",
+    "choices": [
+      {
+        "id": "fs-001-a",
+        "text": "short-term game plan"
+      },
+      {
+        "id": "fs-001-b",
+        "text": "long-range game plan"
+      },
+      {
+        "id": "fs-001-c",
+        "text": "managerial road map"
+      },
+      {
+        "id": "fs-001-d",
+        "text": "overall strategic direction"
+      }
+    ],
+    "correctChoiceId": "fs-001-a",
+    "excerpt": "‘A functional strategy is the short-term game plan for a key functional area within a company’."
+  },
+  {
+    "id": "fs-002",
+    "section": "Foundations & Levels",
+    "prompt": "Which of these is listed as a main purpose of functional strategy?",
+    "choices": [
+      {
+        "id": "fs-002-a",
+        "text": "Determine the overall direction of the corporation"
+      },
+      {
+        "id": "fs-002-b",
+        "text": "Allocate available resources optimally."
+      },
+      {
+        "id": "fs-002-c",
+        "text": "Set debt-equity ratio norms"
+      },
+      {
+        "id": "fs-002-d",
+        "text": "Select the target market"
+      }
+    ],
+    "correctChoiceId": "fs-002-b",
+    "excerpt": "- Allocate available resources optimally."
+  },
+  {
+    "id": "fs-003",
+    "section": "Foundations & Levels",
+    "prompt": "According to Gareth R. Jones, functional strategy strengthens resources and coordination abilities in order to create what?",
+    "choices": [
+      {
+        "id": "fs-003-a",
+        "text": "Competitive advantage"
+      },
+      {
+        "id": "fs-003-b",
+        "text": "Superior profitability"
+      },
+      {
+        "id": "fs-003-c",
+        "text": "Core competencies"
+      },
+      {
+        "id": "fs-003-d",
+        "text": "Strategic advantage"
+      }
+    ],
+    "correctChoiceId": "fs-003-c",
+    "excerpt": "as well as its coordination abilities, in order to create core competencies."
+  },
+  {
+    "id": "fs-004",
+    "section": "Foundations & Levels",
+    "prompt": "Decisions taken at the functional level are referred to as what?",
+    "choices": [
+      {
+        "id": "fs-004-a",
+        "text": "Strategic decisions"
+      },
+      {
+        "id": "fs-004-b",
+        "text": "Grand decisions"
+      },
+      {
+        "id": "fs-004-c",
+        "text": "Corporate decisions"
+      },
+      {
+        "id": "fs-004-d",
+        "text": "Tactical decisions"
+      }
+    ],
+    "correctChoiceId": "fs-004-d",
+    "excerpt": "The decisions taken at this level are referred to as tactical decisions."
+  },
+  {
+    "id": "fs-005",
+    "section": "Foundations & Levels",
+    "prompt": "How does the scope of functional strategy compare with business strategy?",
+    "choices": [
+      {
+        "id": "fs-005-a",
+        "text": "Narrower in scope"
+      },
+      {
+        "id": "fs-005-b",
+        "text": "Broader in scope"
+      },
+      {
+        "id": "fs-005-c",
+        "text": "Identical in scope"
+      },
+      {
+        "id": "fs-005-d",
+        "text": "Unrelated in scope"
+      }
+    ],
+    "correctChoiceId": "fs-005-a",
+    "excerpt": "Functional strategy is narrower in scope than business strategy."
+  },
+  {
+    "id": "fs-006",
+    "section": "Foundations & Levels",
+    "prompt": "What dictates the orientation of the functional strategy?",
+    "choices": [
+      {
+        "id": "fs-006-a",
+        "text": "The external environment"
+      },
+      {
+        "id": "fs-006-b",
+        "text": "Its parent business unit’s strategy"
+      },
+      {
+        "id": "fs-006-c",
+        "text": "The operating strategy"
+      },
+      {
+        "id": "fs-006-d",
+        "text": "The union-management relationship"
+      }
+    ],
+    "correctChoiceId": "fs-006-b",
+    "excerpt": "The orientation of the functional strategy is dictated by its parent business unit’s strategy."
+  },
+  {
+    "id": "fs-007",
+    "section": "Foundations & Levels",
+    "prompt": "The focus of functional strategies is often towards which environment?",
+    "choices": [
+      {
+        "id": "fs-007-a",
+        "text": "Internal environment"
+      },
+      {
+        "id": "fs-007-b",
+        "text": "Shareholder environment"
+      },
+      {
+        "id": "fs-007-c",
+        "text": "External environment"
+      },
+      {
+        "id": "fs-007-d",
+        "text": "Regulatory environment"
+      }
+    ],
+    "correctChoiceId": "fs-007-c",
+    "excerpt": "The focus of these functional strategies is often towards external environment."
+  },
+  {
+    "id": "fs-008",
+    "section": "Foundations & Levels",
+    "prompt": "Functional strategies are detailed statements of what?",
+    "choices": [
+      {
+        "id": "fs-008-a",
+        "text": "The long-term objectives"
+      },
+      {
+        "id": "fs-008-b",
+        "text": "The corporate mission"
+      },
+      {
+        "id": "fs-008-c",
+        "text": "The grand strategy"
+      },
+      {
+        "id": "fs-008-d",
+        "text": "The “means” or activities"
+      }
+    ],
+    "correctChoiceId": "fs-008-d",
+    "excerpt": "These are detailed statements of the “means” or activities that will be used to achieve short-term objectives and establish competitive advantage."
+  },
+  {
+    "id": "fs-009",
+    "section": "Foundations & Levels",
+    "prompt": "Thompson and Strickland say a related role of functional strategy is to create what?",
+    "choices": [
+      {
+        "id": "fs-009-a",
+        "text": "A managerial road map"
+      },
+      {
+        "id": "fs-009-b",
+        "text": "A discretionary framework"
+      },
+      {
+        "id": "fs-009-c",
+        "text": "A two-Q policy"
+      },
+      {
+        "id": "fs-009-d",
+        "text": "A capital allocation strategy"
+      }
+    ],
+    "correctChoiceId": "fs-009-a",
+    "excerpt": "A related role is to create a managerial road map for achieving the functional area’s objectives and mission.”"
+  },
+  {
+    "id": "fs-010",
+    "section": "Foundations & Levels",
+    "prompt": "Pearce and Robinson list marketing, finance, production, R&D, and which other key area for functional strategies?",
+    "choices": [
+      {
+        "id": "fs-010-a",
+        "text": "Logistics"
+      },
+      {
+        "id": "fs-010-b",
+        "text": "Personnel"
+      },
+      {
+        "id": "fs-010-c",
+        "text": "Legal"
+      },
+      {
+        "id": "fs-010-d",
+        "text": "Information technology"
+      }
+    ],
+    "correctChoiceId": "fs-010-b",
+    "excerpt": "“functional strategies must be developed in the key areas of marketing, finance, production, R&D, and personnel."
+  },
+  {
+    "id": "fs-011",
+    "section": "Foundations & Levels",
+    "prompt": "Functional strategies may be regarded as what, making the strategies work?",
+    "choices": [
+      {
+        "id": "fs-011-a",
+        "text": "Managerial game plans"
+      },
+      {
+        "id": "fs-011-b",
+        "text": "Trigger points"
+      },
+      {
+        "id": "fs-011-c",
+        "text": "Decisional guides to action"
+      },
+      {
+        "id": "fs-011-d",
+        "text": "Broad guidelines"
+      }
+    ],
+    "correctChoiceId": "fs-011-c",
+    "excerpt": "Thus, functional strategies may be regarded as decisional guides to action that make the strategies work."
+  },
+  {
+    "id": "fs-012",
+    "section": "Foundations & Levels",
+    "prompt": "Functional strategies help attain superior efficiency, quality, innovation, and what?",
+    "choices": [
+      {
+        "id": "fs-012-a",
+        "text": "Market dominance"
+      },
+      {
+        "id": "fs-012-b",
+        "text": "Debt financing"
+      },
+      {
+        "id": "fs-012-c",
+        "text": "Employee commitment"
+      },
+      {
+        "id": "fs-012-d",
+        "text": "Customer responsiveness"
+      }
+    ],
+    "correctChoiceId": "fs-012-d",
+    "excerpt": "superior efficiency, quality, innovation, and customer responsiveness."
+  },
+  {
+    "id": "fs-013",
+    "section": "Foundations & Levels",
+    "prompt": "Working-capital decisions for a finance manager include receivables management, factoring, payables management, inventory strategy, and what?",
+    "choices": [
+      {
+        "id": "fs-013-a",
+        "text": "Treasury management"
+      },
+      {
+        "id": "fs-013-b",
+        "text": "Capital budgeting"
+      },
+      {
+        "id": "fs-013-c",
+        "text": "Dividend allocation"
+      },
+      {
+        "id": "fs-013-d",
+        "text": "Tax planning"
+      }
+    ],
+    "correctChoiceId": "fs-013-a",
+    "excerpt": "receivables management, factoring, payables management, inventory strategy, and treasury management."
+  },
+  {
+    "id": "fs-014",
+    "section": "Foundations & Levels",
+    "prompt": "Which item does the lesson list under Human Resource Strategy?",
+    "choices": [
+      {
+        "id": "fs-014-a",
+        "text": "Depreciation"
+      },
+      {
+        "id": "fs-014-b",
+        "text": "Retention"
+      },
+      {
+        "id": "fs-014-c",
+        "text": "Funding"
+      },
+      {
+        "id": "fs-014-d",
+        "text": "Debt financing"
+      }
+    ],
+    "correctChoiceId": "fs-014-b",
+    "excerpt": "In human resource strategy, the functions may deal with recruitment and selection of the employees, their retention, training and development, evaluation, and remuneration part."
+  },
+  {
+    "id": "fs-015",
+    "section": "Foundations & Levels",
+    "prompt": "Which issue does the lesson list under Financial Strategy?",
+    "choices": [
+      {
+        "id": "fs-015-a",
+        "text": "Remuneration"
+      },
+      {
+        "id": "fs-015-b",
+        "text": "Evaluation"
+      },
+      {
+        "id": "fs-015-c",
+        "text": "Depreciation"
+      },
+      {
+        "id": "fs-015-d",
+        "text": "Retention"
+      }
+    ],
+    "correctChoiceId": "fs-015-c",
+    "excerpt": "Financial strategy may go with issues of funding, shares, debt financing, depreciation etc.:"
+  },
+  {
+    "id": "fs-016",
+    "section": "Foundations & Levels",
+    "prompt": "Which business strategy aims to offer distinctive or high-quality products and services?",
+    "choices": [
+      {
+        "id": "fs-016-a",
+        "text": "Cost Leadership Strategy"
+      },
+      {
+        "id": "fs-016-b",
+        "text": "Focus strategy"
+      },
+      {
+        "id": "fs-016-c",
+        "text": "Market Dominance"
+      },
+      {
+        "id": "fs-016-d",
+        "text": "Differentiation Strategy"
+      }
+    ],
+    "correctChoiceId": "fs-016-d",
+    "excerpt": "Differentiation Strategy - business aims to offer distinctive or high-quality products and services."
+  },
+  {
+    "id": "fs-017",
+    "section": "Foundations & Levels",
+    "prompt": "The focus strategy competes by concentrating on what?",
+    "choices": [
+      {
+        "id": "fs-017-a",
+        "text": "A specific market segment, customer group, or geographic area"
+      },
+      {
+        "id": "fs-017-b",
+        "text": "Keeping costs low and improving operational efficiency"
+      },
+      {
+        "id": "fs-017-c",
+        "text": "Offering distinctive, valuable, or high-quality products"
+      },
+      {
+        "id": "fs-017-d",
+        "text": "Acquiring or merging with competitors"
+      }
+    ],
+    "correctChoiceId": "fs-017-a",
+    "excerpt": "3. Focus strategy - Competes by concentrating on a specific market segment, customer group, or geographic area."
+  },
+  {
+    "id": "fs-018",
+    "section": "Foundations & Levels",
+    "prompt": "What does Corporate-Level Strategy determine?",
+    "choices": [
+      {
+        "id": "fs-018-a",
+        "text": "How a particular business unit competes in its chosen market"
+      },
+      {
+        "id": "fs-018-b",
+        "text": "The overall direction of the corporation and the businesses in which it operates"
+      },
+      {
+        "id": "fs-018-c",
+        "text": "How key functional areas will be managed in the near future"
+      },
+      {
+        "id": "fs-018-d",
+        "text": "The strategy for basic operating units"
+      }
+    ],
+    "correctChoiceId": "fs-018-b",
+    "excerpt": "Corporate-Level Strategy- Determines the overall direction of the corporation and the businesses in which it operates."
+  },
+  {
+    "id": "fs-019",
+    "section": "Foundations & Levels",
+    "prompt": "In diversified enterprises, which is the still narrower strategy for plants, sales districts and regions?",
+    "choices": [
+      {
+        "id": "fs-019-a",
+        "text": "Corporate Strategy"
+      },
+      {
+        "id": "fs-019-b",
+        "text": "Business Strategy"
+      },
+      {
+        "id": "fs-019-c",
+        "text": "Operating Strategy"
+      },
+      {
+        "id": "fs-019-d",
+        "text": "Functional Strategy"
+      }
+    ],
+    "correctChoiceId": "fs-019-c",
+    "excerpt": "Operating Strategy – And finally, this is a still narrower strategy for basic operating units Examples: plants, sales districts and regions, and departments within functional areas"
+  },
+  {
+    "id": "fs-020",
+    "section": "Foundations & Levels",
+    "prompt": "Functional strategies are at the heart of what?",
+    "choices": [
+      {
+        "id": "fs-020-a",
+        "text": "The corporate portfolio"
+      },
+      {
+        "id": "fs-020-b",
+        "text": "The capital structure"
+      },
+      {
+        "id": "fs-020-c",
+        "text": "Industrial relations"
+      },
+      {
+        "id": "fs-020-d",
+        "text": "Competitive advantage of any firm"
+      }
+    ],
+    "correctChoiceId": "fs-020-d",
+    "excerpt": "Functional strategies are at the heart of competitive advantage of any firm."
+  },
+  {
+    "id": "fs-021",
+    "section": "Fit & Integration",
+    "prompt": "Congruence and coordination among strategies at different organizational levels is called what?",
+    "choices": [
+      {
+        "id": "fs-021-a",
+        "text": "Vertical Fit"
+      },
+      {
+        "id": "fs-021-b",
+        "text": "Horizontal Fit"
+      },
+      {
+        "id": "fs-021-c",
+        "text": "Operational Implementation"
+      },
+      {
+        "id": "fs-021-d",
+        "text": "Internal Consistency"
+      }
+    ],
+    "correctChoiceId": "fs-021-a",
+    "excerpt": "Vertical Fit — Congruence and coordination among strategies at different organizational levels."
+  },
+  {
+    "id": "fs-022",
+    "section": "Fit & Integration",
+    "prompt": "Marketing and finance coordinating their activities with each other is an example of which fit?",
+    "choices": [
+      {
+        "id": "fs-022-a",
+        "text": "Vertical fit"
+      },
+      {
+        "id": "fs-022-b",
+        "text": "Horizontal fit"
+      },
+      {
+        "id": "fs-022-c",
+        "text": "Strategic fit"
+      },
+      {
+        "id": "fs-022-d",
+        "text": "Operating fit"
+      }
+    ],
+    "correctChoiceId": "fs-022-b",
+    "excerpt": "Example Marketing and finance should also coordinate their activities with each other (horizontal"
+  },
+  {
+    "id": "fs-023",
+    "section": "Fit & Integration",
+    "prompt": "When does operational effectiveness result?",
+    "choices": [
+      {
+        "id": "fs-023-a",
+        "text": "When policies outlast the strategy that created them"
+      },
+      {
+        "id": "fs-023-b",
+        "text": "When decisions flow from top management to lower levels"
+      },
+      {
+        "id": "fs-023-c",
+        "text": "When an organization performs value-creating activities optimally and better than its competitors"
+      },
+      {
+        "id": "fs-023-d",
+        "text": "When functional heads work independently"
+      }
+    ],
+    "correctChoiceId": "fs-023-c",
+    "excerpt": "Operational effectiveness results when an organization performs value-creating activities optimally and better than its competitors."
+  },
+  {
+    "id": "fs-024",
+    "section": "Fit & Integration",
+    "prompt": "Viable functional strategies are described as what?",
+    "choices": [
+      {
+        "id": "fs-024-a",
+        "text": "Not compatible with one another"
+      },
+      {
+        "id": "fs-024-b",
+        "text": "Informal and understood"
+      },
+      {
+        "id": "fs-024-c",
+        "text": "Dictated by the external environment"
+      },
+      {
+        "id": "fs-024-d",
+        "text": "Compatible with one another, improving horizontal fit"
+      }
+    ],
+    "correctChoiceId": "fs-024-d",
+    "excerpt": "Viable functional strategies – compatible with one another, improving horizontal fit."
+  },
+  {
+    "id": "fs-025",
+    "section": "Fit & Integration",
+    "prompt": "The main responsibility for creating functional strategies is normally delegated to whom?",
+    "choices": [
+      {
+        "id": "fs-025-a",
+        "text": "The respective functional department heads and process managers"
+      },
+      {
+        "id": "fs-025-b",
+        "text": "Senior executives in the corporate office only"
+      },
+      {
+        "id": "fs-025-c",
+        "text": "Committees of shareholders"
+      },
+      {
+        "id": "fs-025-d",
+        "text": "Union leaders"
+      }
+    ],
+    "correctChoiceId": "fs-025-a",
+    "excerpt": "The main responsibility for creating strategies for important various business functions and processes is normally delegated to the respective functional department heads and process managers."
+  },
+  {
+    "id": "fs-026",
+    "section": "Fit & Integration",
+    "prompt": "Coordination and consistency are best accomplished during which stage?",
+    "choices": [
+      {
+        "id": "fs-026-a",
+        "text": "The implementation stage"
+      },
+      {
+        "id": "fs-026-b",
+        "text": "The deliberation stage"
+      },
+      {
+        "id": "fs-026-c",
+        "text": "The control stage"
+      },
+      {
+        "id": "fs-026-d",
+        "text": "The evaluation stage"
+      }
+    ],
+    "correctChoiceId": "fs-026-b",
+    "excerpt": "Coordination and consistency are best accomplished during the deliberation stage."
+  },
+  {
+    "id": "fs-027",
+    "section": "Fit & Integration",
+    "prompt": "One strategic-choice criterion asks whether a strategy can deal with strategic factors developed in which analysis?",
+    "choices": [
+      {
+        "id": "fs-027-a",
+        "text": "GE/McKinsey Matrix"
+      },
+      {
+        "id": "fs-027-b",
+        "text": "COPE Analysis"
+      },
+      {
+        "id": "fs-027-c",
+        "text": "SWOT analysis"
+      },
+      {
+        "id": "fs-027-d",
+        "text": "Capital budgeting"
+      }
+    ],
+    "correctChoiceId": "fs-027-c",
+    "excerpt": "The capability of the proposed strategy to deal with the specific strategic factors developed in the SWOT analysis."
+  },
+  {
+    "id": "fs-028",
+    "section": "Fit & Integration",
+    "prompt": "Policies tend to be long lived and can even outlast what?",
+    "choices": [
+      {
+        "id": "fs-028-a",
+        "text": "The functional department heads"
+      },
+      {
+        "id": "fs-028-b",
+        "text": "The corporate mission"
+      },
+      {
+        "id": "fs-028-c",
+        "text": "The business unit"
+      },
+      {
+        "id": "fs-028-d",
+        "text": "The particular strategy that created them"
+      }
+    ],
+    "correctChoiceId": "fs-028-d",
+    "excerpt": "Policies tend to be rather long lived and can even outlast the particular strategy that created them."
+  },
+  {
+    "id": "fs-029",
+    "section": "Fit & Integration",
+    "prompt": "Which example does the lesson give of a strategy to avoid?",
+    "choices": [
+      {
+        "id": "fs-029-a",
+        "text": "Imitating a leading competitor's strategy"
+      },
+      {
+        "id": "fs-029-b",
+        "text": "Preventive maintenance"
+      },
+      {
+        "id": "fs-029-c",
+        "text": "Planned transfers"
+      },
+      {
+        "id": "fs-029-d",
+        "text": "Dual distribution"
+      }
+    ],
+    "correctChoiceId": "fs-029-a",
+    "excerpt": "Example: Imitating a leading competitor's strategy may seem effective, but it ignores the company's own strengths and weaknesses and the possibility that the leader may be wrong."
+  },
+  {
+    "id": "fs-030",
+    "section": "Fit & Integration",
+    "prompt": "\"The segration of key organizational tasks\" creates the need for what?",
+    "choices": [
+      {
+        "id": "fs-030-a",
+        "text": "Trade-off decisions"
+      },
+      {
+        "id": "fs-030-b",
+        "text": "Internal consistency"
+      },
+      {
+        "id": "fs-030-c",
+        "text": "Lead times"
+      },
+      {
+        "id": "fs-030-d",
+        "text": "Vertical promotion"
+      }
+    ],
+    "correctChoiceId": "fs-030-b",
+    "excerpt": "The segration of key organizational tasks creates the need for internal consistency."
+  },
+  {
+    "id": "fs-031",
+    "section": "Fit & Integration",
+    "prompt": "In the rapid-expansion example, which approach would be inconsistent with other functional strategies?",
+    "choices": [
+      {
+        "id": "fs-031-a",
+        "text": "Aggressive marketing"
+      },
+      {
+        "id": "fs-031-b",
+        "text": "Progressive HR policies"
+      },
+      {
+        "id": "fs-031-c",
+        "text": "A conservative financial strategy"
+      },
+      {
+        "id": "fs-031-d",
+        "text": "R&D focused on operations"
+      }
+    ],
+    "correctChoiceId": "fs-031-c",
+    "excerpt": "Therefore, a conservative financial strategy would be inconsistent with other functional strategies."
+  },
+  {
+    "id": "fs-032",
+    "section": "Fit & Integration",
+    "prompt": "In the trade-off example, what does marketing orientation emphasize?",
+    "choices": [
+      {
+        "id": "fs-032-a",
+        "text": "Large-volume production with fewer product variations"
+      },
+      {
+        "id": "fs-032-b",
+        "text": "A steady level of production and inventories"
+      },
+      {
+        "id": "fs-032-c",
+        "text": "Direct distribution to users"
+      },
+      {
+        "id": "fs-032-d",
+        "text": "Low-volume, specialized production"
+      }
+    ],
+    "correctChoiceId": "fs-032-d",
+    "excerpt": "Marketing orientation: Emphasizes low-volume, specialized production."
+  },
+  {
+    "id": "fs-033",
+    "section": "Fit & Integration",
+    "prompt": "What determines the level of coordination needed among functional areas?",
+    "choices": [
+      {
+        "id": "fs-033-a",
+        "text": "The intensity of linkages between functional areas"
+      },
+      {
+        "id": "fs-033-b",
+        "text": "The debt-equity ratio"
+      },
+      {
+        "id": "fs-033-c",
+        "text": "The number of suppliers"
+      },
+      {
+        "id": "fs-033-d",
+        "text": "The size of the sales force"
+      }
+    ],
+    "correctChoiceId": "fs-033-a",
+    "excerpt": "The intensity of linkages between functional areas determines the level of coordination needed among them."
+  },
+  {
+    "id": "fs-034",
+    "section": "Fit & Integration",
+    "prompt": "Computer companies promoting products before production could supply them illustrates which consideration?",
+    "choices": [
+      {
+        "id": "fs-034-a",
+        "text": "Trade-Off Decisions"
+      },
+      {
+        "id": "fs-034-b",
+        "text": "Timing of Implementation of Functional Strategies"
+      },
+      {
+        "id": "fs-034-c",
+        "text": "Development of Organizational Capability"
+      },
+      {
+        "id": "fs-034-d",
+        "text": "Internal Consistency"
+      }
+    ],
+    "correctChoiceId": "fs-034-b",
+    "excerpt": "Some computer companies promoted new products before production could provide the required output."
+  },
+  {
+    "id": "fs-035",
+    "section": "Fit & Integration",
+    "prompt": "Organizational capability depends on what?",
+    "choices": [
+      {
+        "id": "fs-035-a",
+        "text": "The degree of union bargaining power"
+      },
+      {
+        "id": "fs-035-b",
+        "text": "The choice of advertising media"
+      },
+      {
+        "id": "fs-035-c",
+        "text": "The degree of integration among functional strategies"
+      },
+      {
+        "id": "fs-035-d",
+        "text": "The rate of dividend payment"
+      }
+    ],
+    "correctChoiceId": "fs-035-c",
+    "excerpt": "Key point: Organizational capability depends on the degree of integration among functional strategies."
+  },
+  {
+    "id": "fs-036",
+    "section": "Marketing Strategy",
+    "prompt": "Developing a new product for an entirely new market is called what?",
+    "choices": [
+      {
+        "id": "fs-036-a",
+        "text": "Intensification"
+      },
+      {
+        "id": "fs-036-b",
+        "text": "Horizontal integration"
+      },
+      {
+        "id": "fs-036-c",
+        "text": "Market penetration"
+      },
+      {
+        "id": "fs-036-d",
+        "text": "Total diversification"
+      }
+    ],
+    "correctChoiceId": "fs-036-d",
+    "excerpt": "Apply total diversification — develop a new product for an entirely new market."
+  },
+  {
+    "id": "fs-037",
+    "section": "Marketing Strategy",
+    "prompt": "Which is listed as a marketing environment analysis tool?",
+    "choices": [
+      {
+        "id": "fs-037-a",
+        "text": "COPE Analysis"
+      },
+      {
+        "id": "fs-037-b",
+        "text": "Net Present Value"
+      },
+      {
+        "id": "fs-037-c",
+        "text": "Two-Q policy"
+      },
+      {
+        "id": "fs-037-d",
+        "text": "Value analysis"
+      }
+    ],
+    "correctChoiceId": "fs-037-a",
+    "excerpt": "Tools/Various analysis: SWOT Analysis, GE/McKinsey Matrix, and COPE Analysis."
+  },
+  {
+    "id": "fs-038",
+    "section": "Marketing Strategy",
+    "prompt": "Under market dominance strategies, which company competes to overtake the market leader?",
+    "choices": [
+      {
+        "id": "fs-038-a",
+        "text": "Follower"
+      },
+      {
+        "id": "fs-038-b",
+        "text": "Challenger"
+      },
+      {
+        "id": "fs-038-c",
+        "text": "Pioneer"
+      },
+      {
+        "id": "fs-038-d",
+        "text": "Late Follower"
+      }
+    ],
+    "correctChoiceId": "fs-038-b",
+    "excerpt": "Challenger – Company that competes to overtake the market leader."
+  },
+  {
+    "id": "fs-039",
+    "section": "Marketing Strategy",
+    "prompt": "Which innovation strategy quickly imitates or improves the pioneers’ innovations?",
+    "choices": [
+      {
+        "id": "fs-039-a",
+        "text": "Pioneers"
+      },
+      {
+        "id": "fs-039-b",
+        "text": "Late Followers"
+      },
+      {
+        "id": "fs-039-c",
+        "text": "Close Followers"
+      },
+      {
+        "id": "fs-039-d",
+        "text": "Challengers"
+      }
+    ],
+    "correctChoiceId": "fs-039-c",
+    "excerpt": "Close Followers – Quickly imitate or improve the pioneers’ innovations."
+  },
+  {
+    "id": "fs-040",
+    "section": "Marketing Strategy",
+    "prompt": "Expanding by controlling suppliers or distributors is which growth strategy?",
+    "choices": [
+      {
+        "id": "fs-040-a",
+        "text": "Horizontal Integration"
+      },
+      {
+        "id": "fs-040-b",
+        "text": "Diversification"
+      },
+      {
+        "id": "fs-040-c",
+        "text": "Intensification"
+      },
+      {
+        "id": "fs-040-d",
+        "text": "Vertical Integration"
+      }
+    ],
+    "correctChoiceId": "fs-040-d",
+    "excerpt": "Vertical Integration – Expanding by controlling suppliers or distributors."
+  },
+  {
+    "id": "fs-041",
+    "section": "Marketing Strategy",
+    "prompt": "Which characteristic of a good marketing strategy requires the plan to flow in a logical manner?",
+    "choices": [
+      {
+        "id": "fs-041-a",
+        "text": "Rational"
+      },
+      {
+        "id": "fs-041-b",
+        "text": "Flexible"
+      },
+      {
+        "id": "fs-041-c",
+        "text": "Comprehensive"
+      },
+      {
+        "id": "fs-041-d",
+        "text": "Consistent"
+      }
+    ],
+    "correctChoiceId": "fs-041-a",
+    "excerpt": "Rational – Maintaining rationality is very necessary; as the plan must flow in the logical manner, otherwise it would not come up with corporate level objective."
+  },
+  {
+    "id": "fs-042",
+    "section": "Marketing Strategy",
+    "prompt": "In Lazer and Kally’s categories, promotional communication to create awareness belongs to which mix?",
+    "choices": [
+      {
+        "id": "fs-042-a",
+        "text": "Product/Service Mix"
+      },
+      {
+        "id": "fs-042-b",
+        "text": "Communication Mix"
+      },
+      {
+        "id": "fs-042-c",
+        "text": "Distribution Mix"
+      },
+      {
+        "id": "fs-042-d",
+        "text": "Marketing Mix"
+      }
+    ],
+    "correctChoiceId": "fs-042-b",
+    "excerpt": "Communication Mix – Promotional communication to create awareness and facilitate market penetration."
+  },
+  {
+    "id": "fs-043",
+    "section": "Marketing Strategy",
+    "prompt": "In marketing-mix coordination, what is finance’s role?",
+    "choices": [
+      {
+        "id": "fs-043-a",
+        "text": "Provides input when a new product concept is involved"
+      },
+      {
+        "id": "fs-043-b",
+        "text": "Provides input when capacity expansion is needed"
+      },
+      {
+        "id": "fs-043-c",
+        "text": "Determines whether expansion is financially feasible"
+      },
+      {
+        "id": "fs-043-d",
+        "text": "Selects advertising media"
+      }
+    ],
+    "correctChoiceId": "fs-043-c",
+    "excerpt": "Finance: Determines whether expansion is financially feasible, since increased volume may reduce profit."
+  },
+  {
+    "id": "fs-044",
+    "section": "Marketing Strategy",
+    "prompt": "According to the lesson, marketing policy must be what?",
+    "choices": [
+      {
+        "id": "fs-044-a",
+        "text": "Static, not dynamic"
+      },
+      {
+        "id": "fs-044-b",
+        "text": "Relatively static, like production policy"
+      },
+      {
+        "id": "fs-044-c",
+        "text": "Informal"
+      },
+      {
+        "id": "fs-044-d",
+        "text": "Dynamic, not static"
+      }
+    ],
+    "correctChoiceId": "fs-044-d",
+    "excerpt": "Marketing policy must be dynamic, not static."
+  },
+  {
+    "id": "fs-045",
+    "section": "Marketing Strategy",
+    "prompt": "Personal selling uses what kind of communication to obtain sales orders?",
+    "choices": [
+      {
+        "id": "fs-045-a",
+        "text": "Two-way communication"
+      },
+      {
+        "id": "fs-045-b",
+        "text": "Mass communication"
+      },
+      {
+        "id": "fs-045-c",
+        "text": "One-way communication"
+      },
+      {
+        "id": "fs-045-d",
+        "text": "Publicity"
+      }
+    ],
+    "correctChoiceId": "fs-045-a",
+    "excerpt": "Personal selling: Uses two-way communication to obtain sales orders."
+  },
+  {
+    "id": "fs-046",
+    "section": "Marketing Strategy",
+    "prompt": "For industrial consumption goods, what receives maximum attention?",
+    "choices": [
+      {
+        "id": "fs-046-a",
+        "text": "Marketing communication"
+      },
+      {
+        "id": "fs-046-b",
+        "text": "Personal selling"
+      },
+      {
+        "id": "fs-046-c",
+        "text": "Continuous marketing research"
+      },
+      {
+        "id": "fs-046-d",
+        "text": "Publicity"
+      }
+    ],
+    "correctChoiceId": "fs-046-b",
+    "excerpt": "Industrial consumption goods: Personal selling receives maximum attention; marketing communication and marketing research are non-issues."
+  },
+  {
+    "id": "fs-047",
+    "section": "Marketing Strategy",
+    "prompt": "How are durable consumer goods distributed, according to the lesson?",
+    "choices": [
+      {
+        "id": "fs-047-a",
+        "text": "A variety of retail outlets"
+      },
+      {
+        "id": "fs-047-b",
+        "text": "Direct distribution after lengthy negotiations"
+      },
+      {
+        "id": "fs-047-c",
+        "text": "Specialist outlets that provide product information and after-sales service"
+      },
+      {
+        "id": "fs-047-d",
+        "text": "Engineers' merchants"
+      }
+    ],
+    "correctChoiceId": "fs-047-c",
+    "excerpt": "Durable consumer goods: Specialist outlets that provide product information and after-sales service."
+  },
+  {
+    "id": "fs-048",
+    "section": "Marketing Strategy",
+    "prompt": "In multiple or dual distribution, what is used?",
+    "choices": [
+      {
+        "id": "fs-048-a",
+        "text": "One channel for all grades"
+      },
+      {
+        "id": "fs-048-b",
+        "text": "Parallel networks for all grades"
+      },
+      {
+        "id": "fs-048-c",
+        "text": "Only the company's own sales centers"
+      },
+      {
+        "id": "fs-048-d",
+        "text": "Two or more channels for two or more grades of the same product"
+      }
+    ],
+    "correctChoiceId": "fs-048-d",
+    "excerpt": "Two or more channels are used for two or more grades of the same product."
+  },
+  {
+    "id": "fs-049",
+    "section": "Marketing Strategy",
+    "prompt": "How many salespersons should there be, according to the lesson?",
+    "choices": [
+      {
+        "id": "fs-049-a",
+        "text": "Sufficient to implement the sales policy, neither more nor less"
+      },
+      {
+        "id": "fs-049-b",
+        "text": "As many as the budget allows"
+      },
+      {
+        "id": "fs-049-c",
+        "text": "Fewer than competitors"
+      },
+      {
+        "id": "fs-049-d",
+        "text": "Enough to cover every region equally"
+      }
+    ],
+    "correctChoiceId": "fs-049-a",
+    "excerpt": "The number of salespersons should be sufficient to implement the sales policy. neither more nor less."
+  },
+  {
+    "id": "fs-050",
+    "section": "Marketing Strategy",
+    "prompt": "Who defined the four Ps as Product, Price, Place, and Promotion?",
+    "choices": [
+      {
+        "id": "fs-050-a",
+        "text": "Frain (1981)"
+      },
+      {
+        "id": "fs-050-b",
+        "text": "McCarthy (1964)"
+      },
+      {
+        "id": "fs-050-c",
+        "text": "Lazer and Kally (1962)"
+      },
+      {
+        "id": "fs-050-d",
+        "text": "Yoder (1972)"
+      }
+    ],
+    "correctChoiceId": "fs-050-b",
+    "excerpt": "Marketing Mix — 4 Ps According to McCarthy (1964), the four Ps are:"
+  },
+  {
+    "id": "fs-051",
+    "section": "Marketing Strategy",
+    "prompt": "How did Frain (1981) describe the four Ps?",
+    "choices": [
+      {
+        "id": "fs-051-a",
+        "text": "A complete package of offer"
+      },
+      {
+        "id": "fs-051-b",
+        "text": "A two-Q policy"
+      },
+      {
+        "id": "fs-051-c",
+        "text": "An oversimplification of marketing operations"
+      },
+      {
+        "id": "fs-051-d",
+        "text": "A managerial road map"
+      }
+    ],
+    "correctChoiceId": "fs-051-c",
+    "excerpt": "According to Frain (1981), the four Ps are an oversimplification of marketing operations."
+  },
+  {
+    "id": "fs-052",
+    "section": "Marketing Strategy",
+    "prompt": "Which component clarifies where, when, and by whom products/services are offered for sale?",
+    "choices": [
+      {
+        "id": "fs-052-a",
+        "text": "Product"
+      },
+      {
+        "id": "fs-052-b",
+        "text": "Price"
+      },
+      {
+        "id": "fs-052-c",
+        "text": "Promotion"
+      },
+      {
+        "id": "fs-052-d",
+        "text": "Place"
+      }
+    ],
+    "correctChoiceId": "fs-052-d",
+    "excerpt": "The functional strategy for the place component clarifies where, when, and by whom the product/services are to be offered for sale."
+  },
+  {
+    "id": "fs-053",
+    "section": "Marketing Strategy",
+    "prompt": "Which marketing component is perhaps the most important consideration in marketing?",
+    "choices": [
+      {
+        "id": "fs-053-a",
+        "text": "Price"
+      },
+      {
+        "id": "fs-053-b",
+        "text": "Product"
+      },
+      {
+        "id": "fs-053-c",
+        "text": "Place"
+      },
+      {
+        "id": "fs-053-d",
+        "text": "Promotion"
+      }
+    ],
+    "correctChoiceId": "fs-053-a",
+    "excerpt": "Functional strategy concerning the price component is perhaps the most important consideration in marketing."
+  },
+  {
+    "id": "fs-054",
+    "section": "Marketing Strategy",
+    "prompt": "In which pricing approach is pricing based on consumer demand?",
+    "choices": [
+      {
+        "id": "fs-054-a",
+        "text": "Cost-oriented approach"
+      },
+      {
+        "id": "fs-054-b",
+        "text": "Market-oriented approach"
+      },
+      {
+        "id": "fs-054-c",
+        "text": "Competition-oriented approach"
+      },
+      {
+        "id": "fs-054-d",
+        "text": "Penetration approach"
+      }
+    ],
+    "correctChoiceId": "fs-054-b",
+    "excerpt": "Market-oriented approach — Pricing is based on consumer demand."
+  },
+  {
+    "id": "fs-055",
+    "section": "Marketing Strategy",
+    "prompt": "A differentiation marketing strategy emphasizes distribution channel “pull” using what?",
+    "choices": [
+      {
+        "id": "fs-055-a",
+        "text": "Promotional allowances to retailers"
+      },
+      {
+        "id": "fs-055-b",
+        "text": "Personal selling"
+      },
+      {
+        "id": "fs-055-c",
+        "text": "Advertising to increase consumer demand"
+      },
+      {
+        "id": "fs-055-d",
+        "text": "Exhibition selling"
+      }
+    ],
+    "correctChoiceId": "fs-055-c",
+    "excerpt": "A marketing functional strategy that emphasizes distribution channel “pull” using advertising to increase consumer demand over “push” using promotional allowances to retailers."
+  },
+  {
+    "id": "fs-056",
+    "section": "Financial Strategy",
+    "prompt": "The financial strategy deals with what?",
+    "choices": [
+      {
+        "id": "fs-056-a",
+        "text": "The availability or sources, usages, and management of funds"
+      },
+      {
+        "id": "fs-056-b",
+        "text": "Recruitment and selection of employees"
+      },
+      {
+        "id": "fs-056-c",
+        "text": "Plant location and capacity"
+      },
+      {
+        "id": "fs-056-d",
+        "text": "Choice of channels"
+      }
+    ],
+    "correctChoiceId": "fs-056-a",
+    "excerpt": "The financial strategy deals with the availability or sources, usages, and management of funds."
+  },
+  {
+    "id": "fs-057",
+    "section": "Financial Strategy",
+    "prompt": "A sound financial plan should show what?",
+    "choices": [
+      {
+        "id": "fs-057-a",
+        "text": "High dependency on outside sources"
+      },
+      {
+        "id": "fs-057-b",
+        "text": "Less dependency on outside sources"
+      },
+      {
+        "id": "fs-057-c",
+        "text": "Maximum leverage"
+      },
+      {
+        "id": "fs-057-d",
+        "text": "Rigid structure"
+      }
+    ],
+    "correctChoiceId": "fs-057-b",
+    "excerpt": "Show less dependency on outside sources."
+  },
+  {
+    "id": "fs-058",
+    "section": "Financial Strategy",
+    "prompt": "Which is listed as an internal source of funds?",
+    "choices": [
+      {
+        "id": "fs-058-a",
+        "text": "Venture capital"
+      },
+      {
+        "id": "fs-058-b",
+        "text": "Loan capital"
+      },
+      {
+        "id": "fs-058-c",
+        "text": "Retained profits"
+      },
+      {
+        "id": "fs-058-d",
+        "text": "Share capital"
+      }
+    ],
+    "correctChoiceId": "fs-058-c",
+    "excerpt": "Retained profits"
+  },
+  {
+    "id": "fs-059",
+    "section": "Financial Strategy",
+    "prompt": "In the usage-of-funds example, what minimum dividend does the business give shareholders?",
+    "choices": [
+      {
+        "id": "fs-059-a",
+        "text": "10%"
+      },
+      {
+        "id": "fs-059-b",
+        "text": "50%"
+      },
+      {
+        "id": "fs-059-c",
+        "text": "2:1"
+      },
+      {
+        "id": "fs-059-d",
+        "text": "20%"
+      }
+    ],
+    "correctChoiceId": "fs-059-d",
+    "excerpt": "Example: A business plans to expand through a merger or acquisition and adopts a policy of giving shareholders a minimum 20% dividend."
+  },
+  {
+    "id": "fs-060",
+    "section": "Financial Strategy",
+    "prompt": "Which shares provide preferential rights regarding dividends and return of capital?",
+    "choices": [
+      {
+        "id": "fs-060-a",
+        "text": "Preference shares"
+      },
+      {
+        "id": "fs-060-b",
+        "text": "Equity shares"
+      },
+      {
+        "id": "fs-060-c",
+        "text": "Debentures"
+      },
+      {
+        "id": "fs-060-d",
+        "text": "Public deposits"
+      }
+    ],
+    "correctChoiceId": "fs-060-a",
+    "excerpt": "Preference shares: Provide preferential rights regarding dividends and return of capital."
+  },
+  {
+    "id": "fs-061",
+    "section": "Financial Strategy",
+    "prompt": "When are cumulative convertible preference shares convertible into equity shares?",
+    "choices": [
+      {
+        "id": "fs-061-a",
+        "text": "Within the first year"
+      },
+      {
+        "id": "fs-061-b",
+        "text": "Between the end of the third year and the fifth year"
+      },
+      {
+        "id": "fs-061-c",
+        "text": "After ten years"
+      },
+      {
+        "id": "fs-061-d",
+        "text": "At any time"
+      }
+    ],
+    "correctChoiceId": "fs-061-b",
+    "excerpt": "Convertible into equity shares between the end of the third year and the fifth year."
+  },
+  {
+    "id": "fs-062",
+    "section": "Financial Strategy",
+    "prompt": "Public deposits are used as a source of what kind of finance?",
+    "choices": [
+      {
+        "id": "fs-062-a",
+        "text": "Long-term only"
+      },
+      {
+        "id": "fs-062-b",
+        "text": "Ownership capital"
+      },
+      {
+        "id": "fs-062-c",
+        "text": "Short- and medium-term finance"
+      },
+      {
+        "id": "fs-062-d",
+        "text": "Venture capital"
+      }
+    ],
+    "correctChoiceId": "fs-062-c",
+    "excerpt": "Public deposits: Fixed-term deposits used as a source of short- and medium-term finance."
+  },
+  {
+    "id": "fs-063",
+    "section": "Financial Strategy",
+    "prompt": "What is the debt-equity ratio norm for private sector companies?",
+    "choices": [
+      {
+        "id": "fs-063-a",
+        "text": "1:1"
+      },
+      {
+        "id": "fs-063-b",
+        "text": "1:2"
+      },
+      {
+        "id": "fs-063-c",
+        "text": "3:1"
+      },
+      {
+        "id": "fs-063-d",
+        "text": "2:1"
+      }
+    ],
+    "correctChoiceId": "fs-063-d",
+    "excerpt": "Private sector companies: 2:1"
+  },
+  {
+    "id": "fs-064",
+    "section": "Financial Strategy",
+    "prompt": "Which is one of the three groups of investment proposals?",
+    "choices": [
+      {
+        "id": "fs-064-a",
+        "text": "Proposal for cost reduction and efficiency escalation"
+      },
+      {
+        "id": "fs-064-b",
+        "text": "Proposal for dividend allocation"
+      },
+      {
+        "id": "fs-064-c",
+        "text": "Proposal for union recognition"
+      },
+      {
+        "id": "fs-064-d",
+        "text": "Proposal for media selection"
+      }
+    ],
+    "correctChoiceId": "fs-064-a",
+    "excerpt": "Proposal for cost reduction and efficiency escalation."
+  },
+  {
+    "id": "fs-065",
+    "section": "Financial Strategy",
+    "prompt": "Which concepts can be employed to evaluate investment proposals?",
+    "choices": [
+      {
+        "id": "fs-065-a",
+        "text": "SWOT and COPE"
+      },
+      {
+        "id": "fs-065-b",
+        "text": "Net Present Value and or Internal Rate of Return"
+      },
+      {
+        "id": "fs-065-c",
+        "text": "Debt-equity ratio norms"
+      },
+      {
+        "id": "fs-065-d",
+        "text": "Two-Q policy"
+      }
+    ],
+    "correctChoiceId": "fs-065-b",
+    "excerpt": "The concept of Net Present Value and or Internal Rate of Return can be employed for the purpose of evaluation."
+  },
+  {
+    "id": "fs-066",
+    "section": "Financial Strategy",
+    "prompt": "From the long-term funding view, dividend may be considered as that \"pan\" of total earnings which does what?",
+    "choices": [
+      {
+        "id": "fs-066-a",
+        "text": "Is retained for future expansion"
+      },
+      {
+        "id": "fs-066-b",
+        "text": "Is paid as stock dividend"
+      },
+      {
+        "id": "fs-066-c",
+        "text": "Cannot be profitably utilized by the firm"
+      },
+      {
+        "id": "fs-066-d",
+        "text": "Is reinvested in facilities"
+      }
+    ],
+    "correctChoiceId": "fs-066-c",
+    "excerpt": "dividend may be considered as that pan of total earnings, which cannot be profitably utilized by the firm."
+  },
+  {
+    "id": "fs-067",
+    "section": "Financial Strategy",
+    "prompt": "What may stable dividend payments positively affect?",
+    "choices": [
+      {
+        "id": "fs-067-a",
+        "text": "Employee turnover"
+      },
+      {
+        "id": "fs-067-b",
+        "text": "Capacity"
+      },
+      {
+        "id": "fs-067-c",
+        "text": "Lead times"
+      },
+      {
+        "id": "fs-067-d",
+        "text": "Share prices"
+      }
+    ],
+    "correctChoiceId": "fs-067-d",
+    "excerpt": "Stable dividend payments are desirable and may positively affect share prices."
+  },
+  {
+    "id": "fs-068",
+    "section": "Financial Strategy",
+    "prompt": "Financial strategies with a longer time horizon guide long-term capital investment, debt financing, dividend allocation, and what?",
+    "choices": [
+      {
+        "id": "fs-068-a",
+        "text": "The firm’s leveraging posture"
+      },
+      {
+        "id": "fs-068-b",
+        "text": "Working capital"
+      },
+      {
+        "id": "fs-068-c",
+        "text": "Short-term assets"
+      },
+      {
+        "id": "fs-068-d",
+        "text": "Payroll"
+      }
+    ],
+    "correctChoiceId": "fs-068-a",
+    "excerpt": "dividend allocation, and the firm’s leveraging posture."
+  },
+  {
+    "id": "fs-069",
+    "section": "Financial Strategy",
+    "prompt": "What does a capital allocation strategy set for investments?",
+    "choices": [
+      {
+        "id": "fs-069-a",
+        "text": "Interest rates"
+      },
+      {
+        "id": "fs-069-b",
+        "text": "Priorities and timing"
+      },
+      {
+        "id": "fs-069-c",
+        "text": "Debt-equity norms"
+      },
+      {
+        "id": "fs-069-d",
+        "text": "Dividend percentages"
+      }
+    ],
+    "correctChoiceId": "fs-069-b",
+    "excerpt": "Rather, a capital allocation strategy sets priorities and timing for these investments."
+  },
+  {
+    "id": "fs-070",
+    "section": "Financial Strategy",
+    "prompt": "Stability or retrenchment strategy often requires a financial strategy focused on what?",
+    "choices": [
+      {
+        "id": "fs-070-a",
+        "text": "Raising venture capital"
+      },
+      {
+        "id": "fs-070-b",
+        "text": "Maximizing leverage"
+      },
+      {
+        "id": "fs-070-c",
+        "text": "The reallocation of existing capital resources"
+      },
+      {
+        "id": "fs-070-d",
+        "text": "Issuing preference shares"
+      }
+    ],
+    "correctChoiceId": "fs-070-c",
+    "excerpt": "Stability or retrenchment generic strategy often requires a financial strategy that focuses on the reallocation of existing capital resources."
+  },
+  {
+    "id": "fs-071",
+    "section": "Operations Strategy",
+    "prompt": "Who described operations strategy as \"The total pattern of decisions which shape the long term capabilities\" of operations?",
+    "choices": [
+      {
+        "id": "fs-071-a",
+        "text": "Twiss"
+      },
+      {
+        "id": "fs-071-b",
+        "text": "Glueck and Jauch"
+      },
+      {
+        "id": "fs-071-c",
+        "text": "Newman and Logan"
+      },
+      {
+        "id": "fs-071-d",
+        "text": "Slack and Lewis"
+      }
+    ],
+    "correctChoiceId": "fs-071-d",
+    "excerpt": "Slack and Lewis: “The total pattern of decisions which shape the long term capabilities of any type of operations"
+  },
+  {
+    "id": "fs-072",
+    "section": "Operations Strategy",
+    "prompt": "In \"Operations vs. Operational\", what does Operational refer to?",
+    "choices": [
+      {
+        "id": "fs-072-a",
+        "text": "Short-term and limited plans"
+      },
+      {
+        "id": "fs-072-b",
+        "text": "Parts of a business that produce goods and services"
+      },
+      {
+        "id": "fs-072-c",
+        "text": "Long-range game plans"
+      },
+      {
+        "id": "fs-072-d",
+        "text": "Corporate direction"
+      }
+    ],
+    "correctChoiceId": "fs-072-a",
+    "excerpt": "Operational – Short-term and limited plans."
+  },
+  {
+    "id": "fs-073",
+    "section": "Operations Strategy",
+    "prompt": "Which approach to operations strategy originates from the practical experiences of the past?",
+    "choices": [
+      {
+        "id": "fs-073-a",
+        "text": "Top-Down Approach"
+      },
+      {
+        "id": "fs-073-b",
+        "text": "Bottom up Approach"
+      },
+      {
+        "id": "fs-073-c",
+        "text": "Cost-oriented approach"
+      },
+      {
+        "id": "fs-073-d",
+        "text": "Market-oriented approach"
+      }
+    ],
+    "correctChoiceId": "fs-073-b",
+    "excerpt": "It originates from the practical experiences of the past."
+  },
+  {
+    "id": "fs-074",
+    "section": "Operations Strategy",
+    "prompt": "In the top-down approach, how do decisions flow?",
+    "choices": [
+      {
+        "id": "fs-074-a",
+        "text": "From lower levels to top management"
+      },
+      {
+        "id": "fs-074-b",
+        "text": "Horizontally among departments"
+      },
+      {
+        "id": "fs-074-c",
+        "text": "From top management to lower levels"
+      },
+      {
+        "id": "fs-074-d",
+        "text": "From customers to suppliers"
+      }
+    ],
+    "correctChoiceId": "fs-074-c",
+    "excerpt": "Decisions flow from top management to lower levels."
+  },
+  {
+    "id": "fs-075",
+    "section": "Operations Strategy",
+    "prompt": "Which is one of Twiss’s stages of involvement in the production process?",
+    "choices": [
+      {
+        "id": "fs-075-a",
+        "text": "Preventive maintenance"
+      },
+      {
+        "id": "fs-075-b",
+        "text": "Parallel channels"
+      },
+      {
+        "id": "fs-075-c",
+        "text": "Cosmetic integration"
+      },
+      {
+        "id": "fs-075-d",
+        "text": "Assembly operation of components"
+      }
+    ],
+    "correctChoiceId": "fs-075-d",
+    "excerpt": "Assembly operation of components."
+  },
+  {
+    "id": "fs-076",
+    "section": "Operations Strategy",
+    "prompt": "What does “Cosmetic” integration involve?",
+    "choices": [
+      {
+        "id": "fs-076-a",
+        "text": "A mix of contractual and self-manufacturing"
+      },
+      {
+        "id": "fs-076-b",
+        "text": "Complete buying only"
+      },
+      {
+        "id": "fs-076-c",
+        "text": "Complete manufacturing only"
+      },
+      {
+        "id": "fs-076-d",
+        "text": "Outsourcing all assembly"
+      }
+    ],
+    "correctChoiceId": "fs-076-a",
+    "excerpt": "“Cosmetic” integration involves a mix of contractual and self-manufacturing to support timeliness, independence, and core competence."
+  },
+  {
+    "id": "fs-077",
+    "section": "Operations Strategy",
+    "prompt": "When may automation efforts fail?",
+    "choices": [
+      {
+        "id": "fs-077-a",
+        "text": "When demand is cyclical"
+      },
+      {
+        "id": "fs-077-b",
+        "text": "When communication from top management is incomplete and employees resist the changes"
+      },
+      {
+        "id": "fs-077-c",
+        "text": "When equipment is state-of-the-art"
+      },
+      {
+        "id": "fs-077-d",
+        "text": "When vendors are close partners"
+      }
+    ],
+    "correctChoiceId": "fs-077-b",
+    "excerpt": "Automation efforts may fail when communication from top management is incomplete and employees resist the changes."
+  },
+  {
+    "id": "fs-078",
+    "section": "Operations Strategy",
+    "prompt": "Which capacity policy uses overtime, subcontracting, buying, or combinations of these?",
+    "choices": [
+      {
+        "id": "fs-078-a",
+        "text": "Maintain a nearly constant production rate"
+      },
+      {
+        "id": "fs-078-b",
+        "text": "Refuse demand"
+      },
+      {
+        "id": "fs-078-c",
+        "text": "Adjust capacity to demand"
+      },
+      {
+        "id": "fs-078-d",
+        "text": "Customer waiting lines"
+      }
+    ],
+    "correctChoiceId": "fs-078-c",
+    "excerpt": "Adjust capacity to demand. Use overtime, subcontracting, buying, or combinations of these."
+  },
+  {
+    "id": "fs-079",
+    "section": "Operations Strategy",
+    "prompt": "Which is a subjective factor in plant location?",
+    "choices": [
+      {
+        "id": "fs-079-a",
+        "text": "Cost of production"
+      },
+      {
+        "id": "fs-079-b",
+        "text": "Cost of transportation"
+      },
+      {
+        "id": "fs-079-c",
+        "text": "Delivery speed"
+      },
+      {
+        "id": "fs-079-d",
+        "text": "Wage rates"
+      }
+    ],
+    "correctChoiceId": "fs-079-d",
+    "excerpt": "Subjective factors: Availability of skilled labor, wage rates, political environment, and absenteeism."
+  },
+  {
+    "id": "fs-080",
+    "section": "Operations Strategy",
+    "prompt": "What does preventive maintenance increase?",
+    "choices": [
+      {
+        "id": "fs-080-a",
+        "text": "Machine availability"
+      },
+      {
+        "id": "fs-080-b",
+        "text": "Inventory levels"
+      },
+      {
+        "id": "fs-080-c",
+        "text": "Debt financing"
+      },
+      {
+        "id": "fs-080-d",
+        "text": "Lead times"
+      }
+    ],
+    "correctChoiceId": "fs-080-a",
+    "excerpt": "Preventive maintenance increases machine availability and minimizes assembly-line bottlenecks caused by sudden failures."
+  },
+  {
+    "id": "fs-081",
+    "section": "Operations Strategy",
+    "prompt": "Which transport modes are listed under outsourcing considerations?",
+    "choices": [
+      {
+        "id": "fs-081-a",
+        "text": "Sea, air, or pipeline"
+      },
+      {
+        "id": "fs-081-b",
+        "text": "Rail, road, or air"
+      },
+      {
+        "id": "fs-081-c",
+        "text": "Road only"
+      },
+      {
+        "id": "fs-081-d",
+        "text": "Courier or post"
+      }
+    ],
+    "correctChoiceId": "fs-081-b",
+    "excerpt": "Transport mode: rail, road, or air."
+  },
+  {
+    "id": "fs-082",
+    "section": "Operations Strategy",
+    "prompt": "Operations management is the process of what?",
+    "choices": [
+      {
+        "id": "fs-082-a",
+        "text": "Communicating with the target market"
+      },
+      {
+        "id": "fs-082-b",
+        "text": "Raising and allocating funds"
+      },
+      {
+        "id": "fs-082-c",
+        "text": "Converting inputs into value-added output"
+      },
+      {
+        "id": "fs-082-d",
+        "text": "Recruiting and training staff"
+      }
+    ],
+    "correctChoiceId": "fs-082-c",
+    "excerpt": "It is the process of converting inputs into value-added output."
+  },
+  {
+    "id": "fs-083",
+    "section": "Operations Strategy",
+    "prompt": "Which question does the purchasing function address?",
+    "choices": [
+      {
+        "id": "fs-083-a",
+        "text": "The debt-equity ratio"
+      },
+      {
+        "id": "fs-083-b",
+        "text": "The choice of advertising media"
+      },
+      {
+        "id": "fs-083-c",
+        "text": "The dividend rate"
+      },
+      {
+        "id": "fs-083-d",
+        "text": "The number of suppliers"
+      }
+    ],
+    "correctChoiceId": "fs-083-d",
+    "excerpt": "the number of suppliers, the criteria to be used in selecting vendors"
+  },
+  {
+    "id": "fs-084",
+    "section": "Operations Strategy",
+    "prompt": "When demand fluctuations are less predictable, what do many firms do?",
+    "choices": [
+      {
+        "id": "fs-084-a",
+        "text": "Subcontract to handle sudden variations in demand"
+      },
+      {
+        "id": "fs-084-b",
+        "text": "Produce to inventory"
+      },
+      {
+        "id": "fs-084-c",
+        "text": "Refuse all demand"
+      },
+      {
+        "id": "fs-084-d",
+        "text": "Raise prices"
+      }
+    ],
+    "correctChoiceId": "fs-084-a",
+    "excerpt": "When demand fluctuations are less predictable, many firms subcontract to handle sudden variations in demand while avoiding idle capacity and excess capital investment."
+  },
+  {
+    "id": "fs-085",
+    "section": "Operations Strategy",
+    "prompt": "If demand is less cyclical, what might a firm emphasize?",
+    "choices": [
+      {
+        "id": "fs-085-a",
+        "text": "Subcontracting"
+      },
+      {
+        "id": "fs-085-b",
+        "text": "Producing to inventory"
+      },
+      {
+        "id": "fs-085-c",
+        "text": "Overtime"
+      },
+      {
+        "id": "fs-085-d",
+        "text": "Customer waiting lines"
+      }
+    ],
+    "correctChoiceId": "fs-085-b",
+    "excerpt": "If demand is less cyclical, a firm might emphasize producing to inventory, desiring a steady level of production and inventories."
+  },
+  {
+    "id": "fs-086",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Which step is part of the Four-Way Approach to HRM Strategy?",
+    "choices": [
+      {
+        "id": "fs-086-a",
+        "text": "Selecting the target market"
+      },
+      {
+        "id": "fs-086-b",
+        "text": "Capital budgeting"
+      },
+      {
+        "id": "fs-086-c",
+        "text": "Applying SWOT analysis"
+      },
+      {
+        "id": "fs-086-d",
+        "text": "Vendor development"
+      }
+    ],
+    "correctChoiceId": "fs-086-c",
+    "excerpt": "Applying SWOT analysis"
+  },
+  {
+    "id": "fs-087",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Industrial Management avoids the idea of treating the worker as what?",
+    "choices": [
+      {
+        "id": "fs-087-a",
+        "text": "A human being"
+      },
+      {
+        "id": "fs-087-b",
+        "text": "A team member"
+      },
+      {
+        "id": "fs-087-c",
+        "text": "A stakeholder"
+      },
+      {
+        "id": "fs-087-d",
+        "text": "A mere commodity"
+      }
+    ],
+    "correctChoiceId": "fs-087-d",
+    "excerpt": "It avoids the idea of treating the worker as a mere commodity."
+  },
+  {
+    "id": "fs-088",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Whose definition says industrial relations \"invoke attempts at arriving at solutions between the conflicting objectives and values\"?",
+    "choices": [
+      {
+        "id": "fs-088-a",
+        "text": "Lester"
+      },
+      {
+        "id": "fs-088-b",
+        "text": "Yoder"
+      },
+      {
+        "id": "fs-088-c",
+        "text": "Newman and Logan"
+      },
+      {
+        "id": "fs-088-d",
+        "text": "Twiss"
+      }
+    ],
+    "correctChoiceId": "fs-088-a",
+    "excerpt": "“Industrial relations invoke attempts at arriving at solutions between the conflicting objectives and values;"
+  },
+  {
+    "id": "fs-089",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Which industrial-relations factor focuses on worker participation, collective bargaining, and grievance handling?",
+    "choices": [
+      {
+        "id": "fs-089-a",
+        "text": "Institutions"
+      },
+      {
+        "id": "fs-089-b",
+        "text": "Methods"
+      },
+      {
+        "id": "fs-089-c",
+        "text": "Characters"
+      },
+      {
+        "id": "fs-089-d",
+        "text": "Contents"
+      }
+    ],
+    "correctChoiceId": "fs-089-b",
+    "excerpt": "Methods that focus on the participation of workers in industrial relation schemes, collective bargaining,"
+  },
+  {
+    "id": "fs-090",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Which personnel policy does the lesson call the most important?",
+    "choices": [
+      {
+        "id": "fs-090-a",
+        "text": "Promotion and transfer"
+      },
+      {
+        "id": "fs-090-b",
+        "text": "Training and development"
+      },
+      {
+        "id": "fs-090-c",
+        "text": "Recruitment Policy"
+      },
+      {
+        "id": "fs-090-d",
+        "text": "Union-management relationship"
+      }
+    ],
+    "correctChoiceId": "fs-090-c",
+    "excerpt": "A. Recruitment Policy -most important policy"
+  },
+  {
+    "id": "fs-091",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "In Yoder’s two-Q recruitment policy, what does Q2 stand for?",
+    "choices": [
+      {
+        "id": "fs-091-a",
+        "text": "Quantity of recruitment"
+      },
+      {
+        "id": "fs-091-b",
+        "text": "Quality of training"
+      },
+      {
+        "id": "fs-091-c",
+        "text": "Quota of promotion"
+      },
+      {
+        "id": "fs-091-d",
+        "text": "Qualification of choice"
+      }
+    ],
+    "correctChoiceId": "fs-091-d",
+    "excerpt": "Q2: Qualification of choice."
+  },
+  {
+    "id": "fs-092",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "What does the lesson say about complete inbreeding in recruitment?",
+    "choices": [
+      {
+        "id": "fs-092-a",
+        "text": "It is not good for the company"
+      },
+      {
+        "id": "fs-092-b",
+        "text": "It is the ideal approach"
+      },
+      {
+        "id": "fs-092-c",
+        "text": "It increases turnover"
+      },
+      {
+        "id": "fs-092-d",
+        "text": "It is required by law"
+      }
+    ],
+    "correctChoiceId": "fs-092-a",
+    "excerpt": "Complete inbreeding is not good for the company."
+  },
+  {
+    "id": "fs-093",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "What does external recruitment introduce?",
+    "choices": [
+      {
+        "id": "fs-093-a",
+        "text": "Lower recruitment costs"
+      },
+      {
+        "id": "fs-093-b",
+        "text": "New approaches, ideas, and culture"
+      },
+      {
+        "id": "fs-093-c",
+        "text": "Complete inbreeding"
+      },
+      {
+        "id": "fs-093-d",
+        "text": "Reduced turnover"
+      }
+    ],
+    "correctChoiceId": "fs-093-b",
+    "excerpt": "-Introduces new approaches, ideas, and culture."
+  },
+  {
+    "id": "fs-094",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Promotion should be based on what?",
+    "choices": [
+      {
+        "id": "fs-094-a",
+        "text": "Seniority only"
+      },
+      {
+        "id": "fs-094-b",
+        "text": "Merit only"
+      },
+      {
+        "id": "fs-094-c",
+        "text": "Both seniority and merit"
+      },
+      {
+        "id": "fs-094-d",
+        "text": "Union approval"
+      }
+    ],
+    "correctChoiceId": "fs-094-c",
+    "excerpt": "Promotion should be based on both seniority and merit."
+  },
+  {
+    "id": "fs-095",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "How does the lesson describe training?",
+    "choices": [
+      {
+        "id": "fs-095-a",
+        "text": "A long drawn process for general purposes"
+      },
+      {
+        "id": "fs-095-b",
+        "text": "A process that works across strategies"
+      },
+      {
+        "id": "fs-095-c",
+        "text": "A two-Q policy"
+      },
+      {
+        "id": "fs-095-d",
+        "text": "A short-term process for increasing employee skills for a predefined purpose"
+      }
+    ],
+    "correctChoiceId": "fs-095-d",
+    "excerpt": "Training: A short-term process for increasing employee skills for a predefined purpose."
+  },
+  {
+    "id": "fs-096",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "What is the ideal union-management relationship?",
+    "choices": [
+      {
+        "id": "fs-096-a",
+        "text": "A straightforward business relationship acting with maturity, rationality, and solidarity"
+      },
+      {
+        "id": "fs-096-b",
+        "text": "A hostile management attitude"
+      },
+      {
+        "id": "fs-096-c",
+        "text": "Increased union bargaining power"
+      },
+      {
+        "id": "fs-096-d",
+        "text": "A politicized internal environment"
+      }
+    ],
+    "correctChoiceId": "fs-096-a",
+    "excerpt": "The ideal relationship is a straightforward business relationship in which union leaders and management act with maturity, rationality, and solidarity."
+  },
+  {
+    "id": "fs-097",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "According to Newman and Logan (1971), a carefully selected policy does what to the scope of corporate strategy?",
+    "choices": [
+      {
+        "id": "fs-097-a",
+        "text": "Narrows it"
+      },
+      {
+        "id": "fs-097-b",
+        "text": "Widens it"
+      },
+      {
+        "id": "fs-097-c",
+        "text": "Replaces it"
+      },
+      {
+        "id": "fs-097-d",
+        "text": "Freezes it"
+      }
+    ],
+    "correctChoiceId": "fs-097-b",
+    "excerpt": "According to Newman and Logan (1971), a carefully selected policy widens the scope of corporate strategy"
+  },
+  {
+    "id": "fs-098",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Which is listed as a reason functional policies are needed?",
+    "choices": [
+      {
+        "id": "fs-098-a",
+        "text": "Increase discretion in decision-making"
+      },
+      {
+        "id": "fs-098-b",
+        "text": "Encourage hasty decisions"
+      },
+      {
+        "id": "fs-098-c",
+        "text": "Limit discretion in decision-making"
+      },
+      {
+        "id": "fs-098-d",
+        "text": "Remove uniformity"
+      }
+    ],
+    "correctChoiceId": "fs-098-c",
+    "excerpt": "Limit discretion in decision-making."
+  },
+  {
+    "id": "fs-099",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Logistics policy asks whether item categorization should be based on annual consumption value, technical importance, or what?",
+    "choices": [
+      {
+        "id": "fs-099-a",
+        "text": "Supplier location"
+      },
+      {
+        "id": "fs-099-b",
+        "text": "Unit price"
+      },
+      {
+        "id": "fs-099-c",
+        "text": "Shelf life"
+      },
+      {
+        "id": "fs-099-d",
+        "text": "Speed of movement"
+      }
+    ],
+    "correctChoiceId": "fs-099-d",
+    "excerpt": "Should it be based on annual consumption value or technical importance or speed of movement?"
+  },
+  {
+    "id": "fs-100",
+    "section": "HRM, Policy, R&D & Logistics",
+    "prompt": "Which question is raised under R&D policy?",
+    "choices": [
+      {
+        "id": "fs-100-a",
+        "text": "Should we assign some of these projects to outside groups?"
+      },
+      {
+        "id": "fs-100-b",
+        "text": "What should be the ordering policy for non-critical items?"
+      },
+      {
+        "id": "fs-100-c",
+        "text": "How much liquid cash should be kept?"
+      },
+      {
+        "id": "fs-100-d",
+        "text": "Who are the potential users?"
+      }
+    ],
+    "correctChoiceId": "fs-100-a",
+    "excerpt": "Should we assign some of these projects to outside groups?"
+  }
+]
