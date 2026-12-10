@@ -13,7 +13,7 @@ const byId = new Map<string, QuizQuestion>()
 for (const list of Object.values(banks)) for (const q of list) byId.set(q.id, q)
 export const getQuestion = (id: string) => byId.get(id)
 
-const storageKey = (topicId: TopicId) => `quizzy-spark:${topicId}:v1`
+const storageKey = (topicId: TopicId) => `quizzy-spark:${topicId}:${topicId === 'exam' ? 'v2' : 'v1'}`
 
 export function newSession(topicId: TopicId): QuizSession {
   const now = new Date().toISOString()

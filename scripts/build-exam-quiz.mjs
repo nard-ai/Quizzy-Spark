@@ -53,18 +53,7 @@ let tf = null
 let preamble = []
 let scenario = null
 
-function emitTf(lines) {
-  for (const line of lines) {
-    if (!line || line === '.' || isNote(line)) continue
-    questions.push({
-      section,
-      prompt: line,
-      choices: ['True', 'False'],
-      correct: tf ? 0 : 1,
-      lines: [line],
-    })
-  }
-}
+function emitTf() {}
 
 function scenarioFrom(lines) {
   const blob = lines.join('\n')
@@ -143,7 +132,8 @@ while (i < rows.length) {
         return { letter: c.letter, text: c.body, marked: r.bold }
       })
       const marked = choices.filter((c) => c.marked)
-      questions.push({
+      const trueFalse = choices.length === 2 && choices.every((c) => c.text === 'True' || c.text === 'False')
+      if (!trueFalse) questions.push({
         section,
         prompt: render(stem),
         choices: choices.map((c) => c.text),
@@ -151,7 +141,7 @@ while (i < rows.length) {
         lines: stem,
         letters: choices.map((c) => c.letter),
       })
-      if (marked.length !== 1 || ![2, 4].includes(choices.length)) problems.push({ n: questions.length, prompt: stem.join(' ').slice(0, 140), marks: marked.map((c) => c.letter), choices: choices.map((c) => c.text) })
+      if (!trueFalse && (marked.length !== 1 || choices.length !== 4)) problems.push({ n: questions.length, prompt: stem.join(' ').slice(0, 140), marks: marked.map((c) => c.letter), choices: choices.map((c) => c.text) })
     } else if (tf !== null) emitTf(texts)
     preamble = []
     tf = /true/i.test(t)
@@ -213,8 +203,9 @@ while (i < rows.length) {
 }
 if (tf !== null && preamble.length) emitTf(preamble.map((r) => r.text))
 
+const bank = questions.filter((q) => !(q.choices.length === 2 && q.choices[0] === 'True' && q.choices[1] === 'False'))
 const source = rows.map((r) => r.text).filter((t) => t && t !== '.')
-const out = questions.map((q, n) => {
+const out = bank.map((q, n) => {
   const id = `ex-${String(n + 1).padStart(4, '0')}`
   const choices = q.choices.map((text, j) => ({ id: `${id}-${q.letters ? q.letters[j].toLowerCase() : j === 0 ? 'a' : 'b'}`, text }))
   return {

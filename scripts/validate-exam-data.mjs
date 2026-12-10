@@ -32,8 +32,9 @@ for (const q of qs) {
 }
 
 const starts = source.filter((t) => /^(?:_{2,}\s*)?\d+\.\s+\S/.test(t)).length
-const tf = qs.filter((q) => q.choices.length === 2 && q.choices[0].text === 'True').length
-if (qs.length - tf !== starts) errors.push(`MC ${qs.length - tf} != question starts ${starts}`)
+if (qs.some((q) => q.choices.length === 2 && q.choices[0].text === 'True' && q.choices[1].text === 'False')) errors.push('true/false question remains')
+if (qs.some((q) => q.choices.length !== 4)) errors.push('a question is not four-choice')
+if (qs.length !== starts) errors.push(`MC ${qs.length} != question starts ${starts}`)
 
 if (errors.length) {
   console.error(errors.slice(0, 40).join('\n'))
