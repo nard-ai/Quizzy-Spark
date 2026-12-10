@@ -1,20 +1,30 @@
 import { useCallback, useEffect, useState } from 'react'
-import type { QuizSession } from '../types/quiz'
-import { TOTAL, getQuestion, loadSession, newSession, questions, saveSession } from '../lib/quizSession'
+import type { QuizSession, TopicId } from '../types/quiz'
+import { getQuestion, loadSession, newSession, questionsFor, saveSession, totalFor } from '../lib/quizSession'
 
 const stamp = (s: QuizSession): QuizSession => ({ ...s, updatedAt: new Date().toISOString() })
+const topics: TopicId[] = ['functional-strategy', 'exam']
 
 export default function useQuizSession() {
-  const [session, setSession] = useState<QuizSession | null>(() => loadSession())
+  const [byTopic, setByTopic] = useState<Record<TopicId, QuizSession | null>>(() => ({
+    'functional-strategy': loadSession('functional-strategy'),
+    exam: loadSession('exam'),
+  }))
 
-  // Persist as a side effect of state, so Strict Mode double-invoked updaters never double-write.
-  useEffect(() => saveSession(session), [session])
+  useEffect(() => {
+    for (const id of topics) saveSession(id, byTopic[id])
+  }, [byTopic])
 
-  const start = useCallback(() => setSession(newSession()), [])
-  const clear = useCallback(() => setSession(null), [])
+  const update = useCallback((topicId: TopicId, fn: (s: QuizSession | null) => QuizSession | null) => {
+    setByTopic((all) => ({ ...all, [topicId]: fn(all[topicId]) }))
+  }, [])
 
-  const answer = useCallback((questionId: string, choiceId: string) => {
-    setSession((s) => {
+  const start = useCallback((topicId: TopicId) => update(topicId, () => newSession(topicId)), [update])
+  const clear = useCallback((topicId: TopicId) => update(topicId, () => null), [update])
+
+  const answer = useCallback((topicId: TopicId, questionId: string, choiceId: string) => {
+    const questions = questionsFor(topicId)
+    update(topicId, (s) => {
       if (!s) return s
       const q = getQuestion(questionId)
       if (!q) return s
@@ -30,13 +40,14 @@ export default function useQuizSession() {
       }
       return s
     })
-  }, [])
+  }, [update])
 
-  const advance = useCallback(() => {
-    setSession((s) => {
+  const advance = useCallback((topicId: TopicId) => {
+    const total = totalFor(topicId)
+    update(topicId, (s) => {
       if (!s || !s.feedbackOpen) return s
       if (s.phase === 'assessment') {
-        if (s.currentIndex < TOTAL - 1) return stamp({ ...s, currentIndex: s.currentIndex + 1, feedbackOpen: false })
+        if (s.currentIndex < total - 1) return stamp({ ...s, currentIndex: s.currentIndex + 1, feedbackOpen: false })
         return s.missedQuestionIds.length
           ? stamp({ ...s, phase: 'review-intro', feedbackOpen: false })
           : stamp({ ...s, phase: 'results', feedbackOpen: false, completedAt: new Date().toISOString() })
@@ -47,9 +58,9 @@ export default function useQuizSession() {
       }
       return s
     })
-  }, [])
+  }, [update])
 
-  const beginReview = useCallback(() => setSession((s) => (s && s.phase === 'review-intro' ? stamp({ ...s, phase: 'review', reviewIndex: 0, feedbackOpen: false }) : s)), [])
+  const beginReview = useCallback((topicId: TopicId) => update(topicId, (s) => (s && s.phase === 'review-intro' ? stamp({ ...s, phase: 'review', reviewIndex: 0, feedbackOpen: false }) : s)), [update])
 
-  return { session, start, clear, answer, advance, beginReview }
+  return { byTopic, start, clear, answer, advance, beginReview }
 }

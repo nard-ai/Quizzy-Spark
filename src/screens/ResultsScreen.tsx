@@ -1,7 +1,7 @@
 import JenMascot from '../components/JenMascot'
 import Doodle from '../components/Doodle'
 
-type Props = { score: number; total: number; reviewed: number; reviewCorrect: number; onHome: () => void; onRetake: () => void }
+type Props = { topicTitle: string; score: number; total: number; reviewed: number; reviewCorrect: number; onHome: () => void; onRetake: () => void }
 
 function message(pct: number) {
   if (pct === 100) return 'A perfect run. Every single spark landed.'
@@ -11,7 +11,7 @@ function message(pct: number) {
   return 'Every expert started somewhere. Retake it when you are ready.'
 }
 
-export default function ResultsScreen({ score, total, reviewed, reviewCorrect, onHome, onRetake }: Props) {
+export default function ResultsScreen({ topicTitle, score, total, reviewed, reviewCorrect, onHome, onRetake }: Props) {
   const pct = Math.round((score / total) * 100)
   const r = 70, c = 2 * Math.PI * r
   return (
@@ -31,7 +31,7 @@ export default function ResultsScreen({ score, total, reviewed, reviewCorrect, o
           </div>
         </div>
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em]">Functional Strategy / results</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em]">{topicTitle} / results</p>
           <h1 id="res-title" className="display relative mt-3 inline-block text-[clamp(3.5rem,9vw,6.5rem)]">
             {score} / {total}
             <Doodle kind="squiggle" className="absolute -bottom-2 left-0 h-4 w-full text-orange" />

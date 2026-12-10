@@ -4,9 +4,10 @@ import JenMascot from '../components/JenMascot'
 import TopicCard from '../components/TopicCard'
 import { topics } from '../data/topics'
 
-type Props = { cta: string; secondary?: string; progress?: string; onPrimary: () => void; onSecondary?: () => void }
+export type TopicActions = { cta: string; secondary?: string; progress?: string; details: string[]; onPrimary: () => void; onSecondary?: () => void }
+type Props = { actions: Record<string, TopicActions> }
 
-export default function CatalogScreen({ cta, secondary, progress, onPrimary, onSecondary }: Props) {
+export default function CatalogScreen({ actions }: Props) {
   const [waving, setWaving] = useState(false)
   const [feature, ...rest] = topics
   const wave = () => { setWaving(true); setTimeout(() => setWaving(false), 1600) }
@@ -43,7 +44,7 @@ export default function CatalogScreen({ cta, secondary, progress, onPrimary, onS
         {[
           ['01', 'Answer once', 'Your first pick is locked and scored. No take-backs.'],
           ['02', 'Learn instantly', 'Every answer shows the exact passage from the lesson.'],
-          ['03', 'Review the misses', 'Missed questions return once after question 100. The score stays put.'],
+          ['03', 'Review the misses', 'Missed questions return once after the last question. The score stays put.'],
         ].map(([n, t, d], i) => (
           <div key={n} className={`p-6 sm:p-8 ${i < 2 ? 'border-b border-ink sm:border-b-0 sm:border-r' : ''}`}>
             <span className="display text-5xl text-orange">{n}</span>
@@ -56,11 +57,11 @@ export default function CatalogScreen({ cta, secondary, progress, onPrimary, onS
       <section id="topics" aria-labelledby="topics-title" className="px-5 py-14 sm:px-8">
         <div className="mb-8 flex items-end justify-between gap-4">
           <h2 id="topics-title" className="display text-[clamp(3rem,8vw,6rem)]">The catalog</h2>
-          <p className="hidden max-w-xs text-right text-sm sm:block">One topic is live. More are on the drawing board.</p>
+          <p className="hidden max-w-xs text-right text-sm sm:block">Two topics are live. More are on the drawing board.</p>
         </div>
         <div className="grid gap-4 md:grid-cols-3">
-          <TopicCard topic={feature} index={0} feature cta={cta} secondary={secondary} progress={progress} onPrimary={onPrimary} onSecondary={onSecondary} />
-          {rest.map((t, i) => <TopicCard key={t.id} topic={t} index={i + 1} />)}
+          <TopicCard topic={feature} index={0} feature {...actions[feature.id]} />
+          {rest.map((t, i) => <TopicCard key={t.id} topic={t} index={i + 1} {...(t.playable ? actions[t.id] : {})} />)}
         </div>
       </section>
       <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-ink px-5 py-6 text-xs font-semibold uppercase tracking-[0.2em] sm:px-8">

@@ -9,9 +9,10 @@ export type QuizQuestion = {
 }
 export type SavedAnswer = { choiceId: string; isCorrect: boolean }
 export type Phase = 'assessment' | 'review-intro' | 'review' | 'results'
+export type TopicId = 'functional-strategy' | 'exam'
 export type QuizSession = {
   version: 1
-  topicId: 'functional-strategy'
+  topicId: TopicId
   phase: Phase
   currentIndex: number
   feedbackOpen: boolean

@@ -7,6 +7,7 @@ import type { JenMood, QuizQuestion, SavedAnswer } from '../types/quiz'
 
 type Props = {
   question: QuizQuestion
+  topicLabel: string
   position: number
   total: number
   review: boolean
@@ -18,7 +19,7 @@ type Props = {
 
 const LETTERS = 'ABCD'
 
-export default function QuizScreen({ question, position, total, review, saved, isLast, onAnswer, onContinue }: Props) {
+export default function QuizScreen({ question, topicLabel, position, total, review, saved, isLast, onAnswer, onContinue }: Props) {
   const [hovering, setHovering] = useState(false)
   const [poked, setPoked] = useState(false)
   const headingRef = useRef<HTMLHeadingElement>(null)
@@ -42,12 +43,12 @@ export default function QuizScreen({ question, position, total, review, saved, i
       <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1fr_260px]">
         <section aria-labelledby="q-heading" className="min-w-0 rounded-[2rem] border-[1.5px] border-ink bg-cream p-5 sm:p-9">
           <div className="mb-6 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-[0.2em]">
-            <span className="rounded-full bg-ink px-3 py-1 text-cream">Functional Strategy</span>
+            <span className="rounded-full bg-ink px-3 py-1 text-cream">{topicLabel}</span>
             <span className="rounded-full border border-ink px-3 py-1">{question.section}</span>
             {review && <span className="rounded-full bg-orange px-3 py-1">Review round</span>}
           </div>
           <ProgressBar value={position} max={total} label={label} review={review} />
-          <h1 id="q-heading" ref={headingRef} tabIndex={-1} className="wrap-anywhere mt-8 text-[clamp(1.5rem,3.2vw,2.4rem)] font-semibold leading-tight tracking-tight outline-none">
+          <h1 id="q-heading" ref={headingRef} tabIndex={-1} className="wrap-anywhere mt-8 whitespace-pre-wrap text-[clamp(1.5rem,3.2vw,2.4rem)] font-semibold leading-tight tracking-tight outline-none">
             <span className="sr-only">{label}. </span>{question.prompt}
           </h1>
           <ol className="mt-7 grid gap-3" aria-label="Answer choices">

@@ -32,7 +32,7 @@ export default function AnswerOption({ choice, letter, locked, selected, correct
         className={`flex min-h-14 w-full items-center gap-4 rounded-2xl border-[1.5px] border-ink px-4 py-3 text-left transition-all disabled:cursor-default ${styles}`}
       >
         <span className={`display grid h-9 w-9 shrink-0 place-items-center rounded-full border-[1.5px] text-lg ${state === 'idle' || state === 'muted' ? 'border-ink' : 'border-current'}`}>{letter}</span>
-        <span className="wrap-anywhere flex-1 text-base font-medium leading-snug">{choice.text}</span>
+        <span className="wrap-anywhere flex-1 whitespace-pre-wrap text-base font-medium leading-snug">{choice.text}</span>
         {state === 'correct' && (
           <span className="flex shrink-0 items-center gap-1 text-xs font-bold uppercase tracking-wider">
             <svg viewBox="0 0 20 20" className="h-5 w-5" aria-hidden="true"><path d="M3 11 l5 5 L17 4" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
